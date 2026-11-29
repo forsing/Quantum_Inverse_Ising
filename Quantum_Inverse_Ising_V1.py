@@ -23,9 +23,9 @@ random.seed(39)
 np.random.seed(39)
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_2986.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_plus_1742.csv"),
+    Path("/data/loto7_4728_k95.csv"),
+    Path("/data/loto7_4728_k95_loto_2986.csv"),
+    Path("/data/loto7_4728_k95_loto_plus_1742.csv"),
 )
 
 N = 39
@@ -1038,7 +1038,7 @@ PROVERA: model na testu nije nadmasio neutralne uslove.
 Zavrsno ucenje: svi istorijski prelazi.
 Lokalni VQE: 64 kandidata.
 Pretraga NEXT: svih 15380937 kombinacija.
-NEXT: [8, 11, 22, 26, 28, 33, 34]
+NEXT: [8, x, 22, y, 28, z, 34]
 
 CSV: loto7_4728_k95_loto_2986.csv
 Ucenje Ising energije: reg=0.1.
@@ -1052,7 +1052,7 @@ PROVERA: model na testu nije nadmasio neutralne uslove.
 Zavrsno ucenje: svi istorijski prelazi.
 Lokalni VQE: 64 kandidata.
 Pretraga NEXT: svih 15380937 kombinacija.
-NEXT: [8, 11, 15, 16, 22, 28, 33]
+NEXT: [8, x, 15, y, 22, z, 33]
 
 CSV: loto7_4728_k95_loto_plus_1742.csv
 Ucenje Ising energije: reg=0.1.
@@ -1066,7 +1066,7 @@ PROVERA: model na testu nije nadmasio neutralne uslove.
 Zavrsno ucenje: svi istorijski prelazi.
 Lokalni VQE: 64 kandidata.
 Pretraga NEXT: svih 15380937 kombinacija.
-NEXT: [2, 8, 10, 14, 24, 33, 34]
+NEXT: [2, x, 10, y, 24, z, 34]
 """
 
 
